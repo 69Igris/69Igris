@@ -58,7 +58,7 @@ const aaryan = {
   <img src="https://streak-stats.demolab.com?user=69Igris&hide_border=true&background=1B1035&ring=FF8FAB&fire=C8324A&currStreakLabel=FF8FAB&sideLabels=FFB7C5&currStreakNum=F8E1E7&sideNums=F8E1E7&dates=B98BA8&stroke=5B2A63" alt="streak"/>
 </p>
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=69Igris&bg_color=1b1035&color=ffb7c5&line=ff8fab&point=ffffff&area=true&area_color=c8324a&hide_border=true&title_color=ff8fab" alt="activity graph"/>
+  <img width="95%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph"/>
 </p>
 
 ## 🐍 桜の蛇 · Contribution snake
