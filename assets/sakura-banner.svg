@@ -28,7 +28,8 @@
 <rect x="1000" y="205" width="80" height="4" fill="#1b1035" opacity=".25"/>
 <path d="M0 320 Q300 270 620 300 T1200 290 L1200 320Z" fill="#140b28" opacity=".85"/>
 <g class="fade"><text class="title" x="60" y="150">Aaryan Yadav</text>
-<text class="sub" x="64" y="195">SOFTWARE DEVELOPER · コードで世界を作る</text></g>
+<text class="sub" x="64" y="195">AI ENGINEER · SOFTWARE DEVELOPER</text>
+<text class="sub" x="64" y="232" style="letter-spacing:4px;font-size:18px">コードで世界を作る</text></g>
 <g style="transform-box:fill-box;transform-origin:center;animation:fall0 13.6s linear -5.5s infinite"><path transform="translate(663,-20) scale(0.64)" d="M0 0 C6 -8 14 -4 10 6 C8 12 2 12 0 8 C-2 12 -8 12 -10 6 C-14 -4 -6 -8 0 0Z" fill="#ffb7c5" opacity="0.70"/></g>
 <style>@keyframes fall0{0%{transform:translate(0,0) rotate(0deg)}50%{transform:translate(55px,180px) rotate(138deg)}100%{transform:translate(50px,380px) rotate(276deg)}}</style>
 <g style="transform-box:fill-box;transform-origin:center;animation:fall1 13.4s linear -3.0s infinite"><path transform="translate(118,-20) scale(0.67)" d="M0 0 C6 -8 14 -4 10 6 C8 12 2 12 0 8 C-2 12 -8 12 -10 6 C-14 -4 -6 -8 0 0Z" fill="#ffb7c5" opacity="0.65"/></g>
